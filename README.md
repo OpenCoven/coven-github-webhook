@@ -1,5 +1,7 @@
 # coven-github webhook
 
+<img src="https://raw.githubusercontent.com/OpenCoven/.github/93d44fab673718401cf8374d1a579813c163db1b/profile/assets/readme-kit/runtime.svg" width="100%" alt="" />
+
 Hosted webhook deployment bundle for the Coven GitHub integration.
 
 This repository tracks the TypeScript webhook adapter used to receive GitHub App
